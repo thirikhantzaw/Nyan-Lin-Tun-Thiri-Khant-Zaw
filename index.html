@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#F7F3EE">
+    <meta name="description" content="A wedding invitation celebrating the love of Paing Myat Soe and Sandar Win.">
+    <title>Nyan Lin Tun & Thiri Khant Zaw | Wedding Invitation</title>
+
+    <link rel="icon" href="image/3.jpg" type="image/jpeg">
+
+    <!-- Google Fonts: Editorial serif + Myanmar font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Noto+Sans+Myanmar:wght@400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Separate CSS file -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="preload" as="image" href="image/4.jpg" fetchpriority="high">
+</head>
+
+<body>
+    <!-- Ambient background -->
+    <div class="ambient-dust" id="ambientDust" aria-hidden="true"></div>
+    <div class="cursor-trail" id="cursorTrail" aria-hidden="true"></div>
+
+    <!-- ================= OPENING COVER ================= -->
+    <section class="cover" id="cover">
+        <div class="cover-frame"></div>
+        <button class="skip-button" id="skipButton" type="button">SKIP ↗</button>
+
+        <div class="cover-content">
+            <span class="eyebrow cover-eyebrow reveal-on-load">
+                <span class="tiny-line"></span>
+                YOU'RE INVITED
+                <span class="tiny-line"></span>
+            </span>
+
+            <p class="cover-intro reveal-on-load">A celebration of love</p>
+
+            <h1 class="cover-names reveal-on-load">
+                Nyan Lin Tun
+                <span class="ampersand">&</span>
+                Thiri Khant Zaw
+            </h1>
+
+            <div class="cover-ornament reveal-on-load" aria-hidden="true">
+                <span></span><span class="ornament-heart">♥</span><span></span>
+            </div>
+
+
+            <div class="invitation-preview reveal-on-load">
+                <div class="preview-image">
+                    <img src="image/3.JPG" alt="Our beautiful wedding moment">
+                </div>
+
+                <div class="preview-content">
+                    <span class="preview-label">TOGETHER WITH OUR FAMILIES</span>
+
+                    <p class="preview-title">
+                        We invite you to share<br>
+                        our special day.
+                    </p>
+
+                    <span class="preview-date">January 18, 2026</span>
+                    <span class="preview-divider"></span>
+                    <span class="preview-venue">Sky Star Hotel · TAMWE</span>
+                </div>
+            </div>
+
+
+            <button class="gold-button open-button" id="openInvitation" type="button">
+                <span>Open Invitation</span>
+                <span class="button-arrow">↗</span>
+            </button>
+
+            <p class="cover-footnote">MADE WITH LOVE · FOR OUR FAVORITE PEOPLE</p>
+        </div>
+    </section>
+
+    <!-- Main invitation remains hidden until opened -->
+    <main id="invitation" class="invitation is-locked" aria-hidden="true">
+
+        <!-- ================= HERO ================= -->
+        <section class="hero" id="home">
+            <div class="hero-image" aria-hidden="true"></div>
+            <div class="hero-overlay"></div>
+            <div class="hero-grain"></div>
+
+            <header class="site-header">
+                <a href="#home" class="brand-mark" aria-label="Back to top">N <span>♥</span> T</a>
+                <span class="header-label">OUR WEDDING DAY</span>
+                <a href="#rsvp" class="header-rsvp">RSVP <span>↗</span></a>
+            </header>
+
+            <div class="countdown-wrap">
+                <p class="countdown-heading">COUNTING DOWN TO FOREVER</p>
+                <div class="countdown" aria-label="Countdown to the wedding">
+                    <div class="countdown-item">
+                        <span id="months">00</span>
+                        <small>MONTHS</small>
+                    </div>
+                    <span class="countdown-colon">:</span>
+                    <div class="countdown-item">
+                        <span id="days">00</span>
+                        <small>DAYS</small>
+                    </div>
+                    <span class="countdown-colon">:</span>
+                    <div class="countdown-item">
+                        <span id="hours">00</span>
+                        <small>HOURS</small>
+                    </div>
+                    <span class="countdown-colon">:</span>
+                    <div class="countdown-item">
+                        <span id="minutes">00</span>
+                        <small>MINS</small>
+                    </div>
+                    <span class="countdown-colon">:</span>
+                    <div class="countdown-item">
+                        <span id="seconds">00</span>
+                        <small>SECS</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-content">
+                <p class="eyebrow hero-eyebrow reveal">THE BEGINNING OF OUR FOREVER</p>
+                <h1 class="hero-title reveal">
+                    Nyan Lin Tun
+                    <span class="hero-ampersand">&</span>
+                    Thiri Khant Zaw
+                </h1>
+                <p class="hero-description reveal">
+                    Two souls, one beautiful journey.<br>
+                    With love in our hearts, we invite you to celebrate our wedding.
+                </p>
+                <div class="hero-date reveal">
+                    <span></span>
+                    SUNDAY · January 18, 2026
+                    <span></span>
+                </div>
+                <a class="gold-button hero-button reveal" href="#story">
+                    <span>EXPLORE OUR STORY</span>
+                    <span class="button-arrow">→</span>
+                </a>
+            </div>
+
+            <div class="hero-bottom">
+                <span>YANGON, MYANMAR</span>
+                <span class="scroll-indicator"><span></span> SCROLL TO DISCOVER</span>
+                <span>EST. 2026</span>
+            </div>
+        </section>
+
+        <!-- ================= STORY ================= -->
+        <section class="story section-padding" id="story">
+            <div class="section-heading reveal">
+                <span class="eyebrow">A LITTLE ABOUT US</span>
+                <h2>Two Hearts, <em>One Story</em></h2>
+                <p class="section-subtitle">Some stories are written in the stars. Ours was written in every little
+                    moment.</p>
+            </div>
+
+            <div class="story-couple reveal">
+                <article class="person-card">
+                    <div class="monogram">N</div>
+                    <span class="person-label">THE GROOM</span>
+                    <h3>Nyan Lin Tun</h3>
+                    <p>Her favorite person, her safe place, and the one who chooses her every day.</p>
+                </article>
+
+                <div class="story-heart" aria-hidden="true">
+                    <span class="heart-line"></span>
+                    <span class="heart-symbol">♥</span>
+                    <span class="heart-line"></span>
+                </div>
+
+                <article class="person-card">
+                    <div class="monogram">T</div>
+                    <span class="person-label">THE BRIDE</span>
+                    <h3>Thiri Khant Zaw</h3>
+                    <p>His best friend, his greatest blessing, and the home he carries in his heart.</p>
+                </article>
+            </div>
+
+            <div class="story-copy reveal">
+                <span class="quote-mark">“</span>
+                <p>
+                    What began as two separate journeys slowly became one shared dream.
+                    Through ordinary days and unforgettable moments, we found something
+                    rare: a love that feels like home. Now, with grateful hearts and
+                    joyful anticipation, we're ready to begin our next chapter together.
+                </p>
+                <span class="story-signature">With love, N & T</span>
+            </div>
+
+            <a class="text-link reveal" href="#gallery">
+                DISCOVER OUR MEMORIES <span>↗</span>
+            </a>
+        </section>
+
+        <!-- ================= GALLERY ================= -->
+        <section class="gallery section-padding" id="gallery">
+            <div class="gallery-heading reveal">
+                <div>
+                    <span class="eyebrow">OUR MEMORIES</span>
+                    <h2>Love <em>Gallery</em></h2>
+                </div>
+                <p>A few little pieces of our forever.<br>Every picture holds a thousand feelings.</p>
+            </div>
+
+            <div class="gallery-strip reveal" aria-label="Wedding photo gallery">
+                <button class="gallery-photo photo-one active" type="button" data-caption="The beginning of everything"
+                    aria-label="Select photo one">
+                    <img src="image/_21A0905 copy.jpg" alt="Our wedding memory" loading="lazy" decoding="async">
+                    <span class="photo-number">01</span>
+                    <span class="photo-caption">The beginning of everything</span>
+                </button>
+
+                <button class="gallery-photo photo-two" type="button" data-caption="Little moments, big love"
+                    aria-label="Select photo two">
+                    <img src="image/_21A0962 copy.jpg" alt="Our wedding memory" loading="lazy" decoding="async">
+                    <span class="photo-number">02</span>
+                    <span class="photo-caption">Little moments, big love</span>
+                </button>
+
+                <button class="gallery-photo photo-three" type="button" data-caption="Always better together"
+                    aria-label="Select photo three">
+                    <img src="image/_21A1002 copy.jpg" alt="Our wedding memory" loading="lazy" decoding="async">
+                    <span class="photo-number">03</span>
+                    <span class="photo-caption">Always better together</span>
+                </button>
+
+                <button class="gallery-photo photo-four" type="button" data-caption="Our favorite kind of forever"
+                    aria-label="Select photo four">
+                    <img src="image/_21A0878 copy.jpg" alt="Our wedding memory" loading="lazy" decoding="async">
+                    <span class="photo-number">04</span>
+                    <span class="photo-caption">Our favorite kind of forever</span>
+                </button>
+            </div>
+
+            <div class="gallery-bottom reveal">
+                <span class="gallery-current" id="galleryCurrent">01 / 04</span>
+                <p id="galleryCaption">The beginning of everything</p>
+                <span class="gallery-note">MEMORIES TO KEEP FOREVER ♥</span>
+            </div>
+        </section>
+
+        <!-- ================= VENUE ================= -->
+        <section class="venue section-padding" id="venue">
+            <div class="venue-heading section-heading reveal">
+                <span class="eyebrow">SAVE THE DATE</span>
+                <h2>Find Us <em>There</em></h2>
+                <p class="section-subtitle">Your presence will make our special day even more meaningful.</p>
+            </div>
+
+            <div class="venue-layout">
+                <div class="venue-details reveal">
+                    <span class="venue-kicker">THE CELEBRATION</span>
+                    <h3>Sky Star Hotel</h3>
+                    <p class="venue-area">TAMWE · YANGON, MYANMAR</p>
+
+                    <div class="detail-row">
+                        <span class="detail-icon">✦</span>
+                        <div>
+                            <small>DATE</small>
+                            <p>Sunday, January 18, 2026</p>
+                        </div>
+                    </div>
+
+                    <div class="detail-row">
+                        <span class="detail-icon">◷</span>
+                        <div>
+                            <small>CEREMONY</small>
+                            <p>09:00AM - 11:00AM</p>
+                        </div>
+                    </div>
+
+                    <div class="detail-row">
+                        <span class="detail-icon">⌖</span>
+                        <div>
+                            <small>LOCATION</small>
+                            <p>Sky Star Hotel, Tamwe Township, Yangon</p>
+                        </div>
+                    </div>
+
+                    <p class="venue-note">
+                        We would be honored to celebrate this beautiful beginning with you.
+                        Please join us for a day filled with love, laughter, and precious memories.
+                    </p>
+
+                    <a class="gold-button maps-button"
+                        href="https://www.google.com/maps/place/Sky+Star+Hotel/@16.8184785,96.1721435,17z/data=!4m9!3m8!1s0x30c1eccabf75e3c7:0x9fae3b92080471be!5m2!4m1!1i2!8m2!3d16.8184734!4d96.1747184!16s%2Fg%2F1q4kp5r7d?entry=ttu&g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D"
+                        target="_blank" rel="noopener noreferrer">
+                        <span>Open in Maps</span>
+                        <span class="button-arrow">↗</span>
+                    </a>
+                </div>
+
+                <div class="map-card reveal">
+                    <div class="map-topline">
+                        <span>THE WAY TO OUR HEARTS</span>
+                        <span>01 — YANGON</span>
+                    </div>
+
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3552.829844701596!2d33.8297464!3d27.0671184!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x144d7f005cc3811f%3A0xb37da02e1419ffd1!2sSky%20Star%20Hotel!5e0!3m2!1sen!2snl!4v1796707112297!5m2!1sen!2snl"
+                        width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="strict-origin-when-cross-origin"></iframe>
+
+                    <a class="map-caption"
+                        href="https://www.google.com/maps/place/Sky+Star+Hotel/@16.8184785,96.1721435,17z/data=!4m9!3m8!1s0x30c1eccabf75e3c7:0x9fae3b92080471be!5m2!4m1!1i2!8m2!3d16.8184734!4d96.1747184!16s%2Fg%2F1q4kp5r7d?entry=ttu&g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D"
+                        target="_blank" rel="noopener noreferrer">
+                        <span>
+                            <strong>Sky Star Hotel</strong>
+                            <small>Thaketa Township, Yangon</small>
+                        </span>
+                        <span class="map-arrow">↗</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= RSVP ================= -->
+        <section class="rsvp section-padding" id="rsvp">
+            <div class="rsvp-heading section-heading reveal">
+                <span class="eyebrow">THE DAY WON'T BE THE SAME WITHOUT YOU</span>
+                <h2>Will You <em>Join Us?</em></h2>
+                <p class="section-subtitle">Kindly let us know if you'll be celebrating with us.</p>
+            </div>
+
+            <form class="rsvp-card reveal" id="rsvpForm">
+                <div class="form-top">
+                    <span class="form-monogram">N <i>♥</i> T</span>
+                    <span class="form-edition">WEDDING · 2026</span>
+                </div>
+
+                <label class="form-label" for="guestName">YOUR NAME <span>*</span></label>
+                <input id="guestName" name="guestName" type="text" placeholder="Enter your full name"
+                    autocomplete="name" required>
+
+                <fieldset class="attendance-field">
+                    <legend class="form-label">WILL YOU ATTEND? <span>*</span></legend>
+                    <div class="attendance-options">
+                        <label class="attendance-option">
+                            <input type="radio" name="attendance" value="Joyfully Accept" required>
+                            <span class="attendance-box">
+                                <span class="attendance-heart">♥</span>
+                                <strong>Joyfully Accept</strong>
+                                <small>Count me in!</small>
+                            </span>
+                        </label>
+
+                        <label class="attendance-option">
+                            <input type="radio" name="attendance" value="Regretfully Decline" required>
+                            <span class="attendance-box">
+                                <span class="attendance-heart">♡</span>
+                                <strong>Regretfully Decline</strong>
+                                <small>With love and regrets</small>
+                            </span>
+                        </label>
+                    </div>
+                </fieldset>
+
+                <label class="form-label" for="guestNote">A LITTLE NOTE <span class="optional">(OPTIONAL)</span></label>
+                <textarea id="guestNote" name="guestNote" rows="3"
+                    placeholder="Leave us a little message..."></textarea>
+
+                <button class="gold-button submit-button" type="submit">
+                    <span>SEND RESPONSE</span>
+                    <span class="button-arrow">↗</span>
+                </button>
+
+                <p class="form-privacy">MADE WITH LOVE · YOUR RESPONSE STAYS PRIVATE</p>
+                <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+            </form>
+        </section>
+
+        <!-- ================= DARK FOOTER ================= -->
+        <footer class="footer">
+            <div class="footer-glow" aria-hidden="true"></div>
+            <div class="footer-content reveal">
+                <span class="eyebrow footer-eyebrow">AND SO, OUR FOREVER BEGINS</span>
+                <span class="footer-heart">♥</span>
+                <blockquote>
+                    “The best thing to hold onto in life is each other.”
+                </blockquote>
+                <p class="footer-names">Nyan Lin Tun <i>&</i> Thiri Khant Zaw</p>
+                <span class="footer-rule"></span>
+                <p class="footer-date">January 18, 2026 · Sky Star Hotel, TAMWE</p>
+                <p class="footer-thanks">Thank you for being part of our story.</p>
+                <a class="back-to-top" href="#home">BACK TO THE BEGINNING ↑</a>
+            </div>
+            <div class="footer-bottom">
+                <span>WITH LOVE, ALWAYS</span>
+                <span>© 2026 N & T</span>
+            </div>
+        </footer>
+    </main>
+
+    <!-- RSVP feedback toast -->
+    <div class="toast" id="toast" role="status" aria-live="polite">
+        <span class="toast-icon">♥</span>
+        <span id="toastMessage">Thank you for your response!</span>
+    </div>
+
+    <script>
+        /* =========================================
+           CUSTOMIZE YOUR WEDDING DETAILS HERE
+        ========================================= */
+        const WEDDING_DATE = new Date("2026-12-06T16:00:00+06:30");
+
+        /* Opening invitation reveal */
+        const cover = document.getElementById("cover");
+        const invitation = document.getElementById("invitation");
+        const openButton = document.getElementById("openInvitation");
+        const skipButton = document.getElementById("skipButton");
+
+        function openWeddingInvitation() {
+            if (!invitation.classList.contains("is-locked")) return;
+
+            cover.classList.add("cover-opening");
+
+            window.setTimeout(() => {
+                cover.classList.add("cover-hidden");
+                invitation.classList.remove("is-locked");
+                invitation.setAttribute("aria-hidden", "false");
+                document.body.classList.add("invitation-open");
+
+                window.setTimeout(() => {
+                    document.getElementById("home").scrollIntoView({
+                        behavior: "smooth",
+                        block: "start"
+                    });
+                    observeRevealElements();
+                }, 100);
+            }, 650);
+        }
+
+        openButton.addEventListener("click", openWeddingInvitation);
+        skipButton.addEventListener("click", openWeddingInvitation);
+
+        /* Live countdown: month count is calendar-based */
+        const countdownNodes = {
+            months: document.getElementById("months"),
+            days: document.getElementById("days"),
+            hours: document.getElementById("hours"),
+            minutes: document.getElementById("minutes"),
+            seconds: document.getElementById("seconds")
+        };
+
+        function pad(number) {
+            return String(number).padStart(2, "0");
+        }
+
+        function updateCountdown() {
+            const now = new Date();
+            const target = WEDDING_DATE;
+
+            if (now >= target) {
+                Object.values(countdownNodes).forEach(node => {
+                    node.textContent = "00";
+                });
+                document.querySelector(".countdown-heading").textContent =
+                    "TODAY WE BEGIN FOREVER";
+                return;
+            }
+
+            let cursor = new Date(now);
+            let months = 0;
+
+            while (true) {
+                const nextMonth = new Date(cursor);
+                nextMonth.setMonth(nextMonth.getMonth() + 1);
+
+                if (nextMonth <= target) {
+                    cursor = nextMonth;
+                    months++;
+                } else {
+                    break;
+                }
+            }
+
+            let remaining = Math.max(0, target.getTime() - cursor.getTime());
+            const dayMs = 24 * 60 * 60 * 1000;
+            const hourMs = 60 * 60 * 1000;
+            const minuteMs = 60 * 1000;
+
+            const days = Math.floor(remaining / dayMs);
+            remaining %= dayMs;
+
+            const hours = Math.floor(remaining / hourMs);
+            remaining %= hourMs;
+
+            const minutes = Math.floor(remaining / minuteMs);
+            const seconds = Math.floor((remaining % minuteMs) / 1000);
+
+            countdownNodes.months.textContent = pad(months);
+            countdownNodes.days.textContent = pad(days);
+            countdownNodes.hours.textContent = pad(hours);
+            countdownNodes.minutes.textContent = pad(minutes);
+            countdownNodes.seconds.textContent = pad(seconds);
+        }
+
+        updateCountdown();
+        window.setInterval(updateCountdown, 1000);
+
+        /* Scroll reveal with IntersectionObserver */
+        let revealObserver;
+
+        function observeRevealElements() {
+            if (!("IntersectionObserver" in window)) {
+                document.querySelectorAll(".reveal").forEach(el => {
+                    el.classList.add("is-visible");
+                });
+                return;
+            }
+
+            if (revealObserver) revealObserver.disconnect();
+
+            revealObserver = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add("is-visible");
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, {
+                threshold: 0.12,
+                rootMargin: "0px 0px -35px 0px"
+            });
+
+            document.querySelectorAll(".reveal").forEach(el => {
+                revealObserver.observe(el);
+            });
+        }
+
+        observeRevealElements();
+
+        /* Ambient gold dust particles */
+        const dustContainer = document.getElementById("ambientDust");
+        const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+        if (!reduceMotion) {
+            for (let i = 0; i < 28; i++) {
+                const dust = document.createElement("span");
+                dust.className = "dust-particle";
+                dust.style.left = Math.random() * 100 + "%";
+                dust.style.top = Math.random() * 100 + "%";
+                dust.style.setProperty("--dust-duration", (7 + Math.random() * 12) + "s");
+                dust.style.setProperty("--dust-delay", (-Math.random() * 15) + "s");
+                dust.style.setProperty("--dust-drift", (Math.random() * 80 - 40) + "px");
+                dustContainer.appendChild(dust);
+            }
+        }
+
+        /* Cursor/touch heart trail */
+        const trail = document.getElementById("cursorTrail");
+        const heartColors = ["#C6A45C", "#DDA5A8", "#EBC4C6", "#B68F40", "#F2D7D3"];
+        let lastHeartTime = 0;
+        let touchHeartTime = 0;
+
+        function createHeart(x, y) {
+            if (reduceMotion || !document.body.classList.contains("invitation-open")) return;
+
+            const heart = document.createElement("span");
+            heart.className = "trail-heart";
+            heart.textContent = Math.random() > 0.15 ? "♥" : "♡";
+            heart.style.left = x + "px";
+            heart.style.top = y + "px";
+            heart.style.color = heartColors[Math.floor(Math.random() * heartColors.length)];
+            heart.style.setProperty("--drift-x", (Math.random() * 90 - 45) + "px");
+            heart.style.setProperty("--rotate", (Math.random() * 70 - 35) + "deg");
+            heart.style.setProperty("--heart-size", (10 + Math.random() * 12) + "px");
+            trail.appendChild(heart);
+
+            window.setTimeout(() => heart.remove(), 1500);
+        }
+
+        document.addEventListener("mousemove", event => {
+            const now = performance.now();
+            if (now - lastHeartTime < 65) return;
+            lastHeartTime = now;
+            createHeart(event.clientX, event.clientY);
+        }, { passive: true });
+
+        document.addEventListener("touchmove", event => {
+            const now = performance.now();
+            if (now - touchHeartTime < 100) return;
+            touchHeartTime = now;
+
+            const touch = event.touches[0];
+            if (touch) createHeart(touch.clientX, touch.clientY);
+        }, { passive: true });
+
+        /* Gallery photo selection */
+        const galleryPhotos = document.querySelectorAll(".gallery-photo");
+        const galleryCurrent = document.getElementById("galleryCurrent");
+        const galleryCaption = document.getElementById("galleryCaption");
+
+        galleryPhotos.forEach((photo, index) => {
+            photo.addEventListener("click", () => {
+                galleryPhotos.forEach(item => item.classList.remove("active"));
+                photo.classList.add("active");
+                galleryCurrent.textContent = pad(index + 1) + " / " + pad(galleryPhotos.length);
+                galleryCaption.textContent = photo.dataset.caption || "";
+            });
+        });
+
+        /* RSVP form: demo-only submission, no server/database connected */
+        const rsvpForm = document.getElementById("rsvpForm");
+        const toast = document.getElementById("toast");
+        const toastMessage = document.getElementById("toastMessage");
+        const formFeedback = document.getElementById("formFeedback");
+        let toastTimeout;
+
+        function showToast(message) {
+            toastMessage.textContent = message;
+            toast.classList.add("toast-visible");
+            window.clearTimeout(toastTimeout);
+            toastTimeout = window.setTimeout(() => {
+                toast.classList.remove("toast-visible");
+            }, 3800);
+        }
+
+        rsvpForm.addEventListener("submit", event => {
+            event.preventDefault();
+
+            if (!rsvpForm.reportValidity()) return;
+
+            const formData = new FormData(rsvpForm);
+            const guestName = String(formData.get("guestName") || "").trim();
+            const attendance = String(formData.get("attendance") || "");
+
+            if (!guestName || !attendance) return;
+
+            const accepted = attendance === "Joyfully Accept";
+            const message = accepted
+                ? `Thank you, ${guestName}! We can't wait to celebrate with you. ♥`
+                : `Thank you for letting us know, ${guestName}. Sending you love. ♥`;
+
+            formFeedback.textContent = message;
+            showToast(accepted
+                ? "Your love and presence mean so much to us!"
+                : "Thank you for your kind response.");
+
+            rsvpForm.classList.add("form-submitted");
+            rsvpForm.querySelector(".submit-button span:first-child").textContent =
+                "RESPONSE RECEIVED";
+
+            /*
+              To save RSVPs online, connect this form to a backend,
+              Google Apps Script web app, or an approved form service.
+              This example only displays a local confirmation message.
+            */
+        });
+
+        /* Smooth anchor navigation */
+        document.querySelectorAll('a[href^="#"]').forEach(link => {
+            link.addEventListener("click", event => {
+                const target = document.querySelector(link.getAttribute("href"));
+                if (!target) return;
+
+                event.preventDefault();
+                target.scrollIntoView({ behavior: "smooth", block: "start" });
+            });
+        });
+    </script>
+</body>
+
+</html>
